@@ -1,3 +1,16 @@
+# Version 0.6.0
+6/18/2011
+
+## General
+
+Huge rewrites in the code as I prepare to start fleshing out options.html.
+
+More importantly, you now have the option of hiding the random "You Might Like..." matches (I don't like you! Go away!) and your list of Recently Viewed users can now display up to 10 rows of users (scrollable via the mousewheel and oh so pretty).
+
+You might also be interested to know that the Changelog and About sections are now pulled in dynamically off the new wiki. Yes, there's the beginnings of a wiki, and there's a new source control repository. Visit https://github.com/michaeldrotar/Better-Cupid/ for all this and more (or so they tell me).
+
+
+
 # Version 0.5.0
 6/5/2011
 
