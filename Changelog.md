@@ -27,6 +27,8 @@ Continue on for a list of the other things to expect in this new version...
 + The thumbnails on the match search page will no longer get really big and run together when addons are changed. This was happening due to a bug in Chrome (66806). Until it's fixed, I'll have to do all my styling through javascript instead of css.
 + The page numbers are back at the bottom of the Match Search page as well as at the top. I never intended to remove them from the bottom, but I accidentally did when I got rid of the options from v0.1.0.
 
+
+
 # Version 0.4.0
 6/1/2011
 
@@ -40,3 +42,104 @@ Continue on for a list of the other things to expect in this new version...
 + During the initial load, once it's loaded all the pages, it will now show a message stating that it's sorting all the questions. If there are more than 500 questions to sort, it will also display a message to let you know that it may take awhile and that Chrome may say the page has become unresponsive. Unfortunately, I don't have a better way of searching this much data without freezing the page, but I'll have to work on it.
 + A progress bar has been added that'll appear beneath the search box while a search is running. It will disappear when the search has finished.
 + When a search is started, any pre-existing results will be faded out to show that they may not be a real result. For instance, take the instance of having 1500 questions to search through. You run search A and questions 1000 and 1200 are visible at the end of it. You then run search B and questions 1000 and 1200 are still on the page because the search algorithm hasn't checked them yet. In order to indicate that they haven't been checked yet, they'll now be faded out and then they'll either be removed or faded back in once the search algorithm reaches them.
+
+
+
+# Version 0.3.3
+5/26/2011
+
+## Bug Fixes
+
++ Should no longer crash on the match search page or any other page that has a lengthy page navigation list on it.
+
+
+
+# Version 0.3.2
+5/25/2011
+
+## Bug Fixes
+
++ When clicking on the detail pane for the random person on the home page, all clicks were going to the last person instead of the visible person. They should now go to the visible person.
+
+
+
+# Version 0.3.1
+5/25/2011
+
+## Bug Fixes
+
++ The homepage now shows the first random person by default instead of the last.
++ The last random person on the homepage is no longer shifted 6 pixels to the right.
+
+
+
+# Version 0.3.0
+5/24/2011
+
+## Homepage
+
++ The appearance of the random matches at the top has changed significantly. The thumbnail images have been enlarged and move up into two rows, and only one person's details is shown.
+
+    This area has always bugged me.. the point, I imagine, is to show a bunch of pseudo-random people and perhaps one will catch your eye.. perhaps someone that you don't technically match well with so you wouldn't otherwise normally notice. However, having to scroll the pane defeats the purpose because you only see a handful of them and for the usually short amount of time you spend on the homepage, you may not want to stop and scroll.
+
+## Questions
+
++ The search box will start executing your search as you type. No more need to hit enter or click that button.
+
+## Bug Fixes
+
++ The bars in the profile's Personality tab should no longer move when the screen scrolls.
++ Hiding people with underscores in thier name on the home screen should now function properly.
++ The search feature on the Questions page should work even if there's only one page of questions.
++ Features that the user chose to disable in the original version will no longer be disabled. Since the option to enable/disable the features was removed, all features should be on.
+
+
+
+# Version 0.2.0
+5/12/2011
+
+## General
+
+I've expanded the Options page to include a Changelog and About section.
+
+A BetterCupid icon has been added. For now, it simply opens up the OkCupid website in a new tab.
+
+Most menus that appear on the right side of the screen will now scroll with the screen. This is handy when answering questions on a person's profile, so that you can see how your numbers are changing without scrolling all the way up and back down.
+
+## Questions
+
+When answering questions under the "Improve Matches" section, I've noticed that sometimes you can't skip them. Well what's the point of that? Some of those questions are horrible! You can skip any question you want to now.
+
+When you answer a question on someone's profile, your match, friend, and enemy percentages as well as a few other things will update.
+
+Question searches should run faster now.
+
+
+
+# Version 0.1.0
+5/2/2011
+
+
+## Initial Release
+
+I created a basic options page that allows you to enable or disable the various features that this initial release provides. I felt that it was important because I didn't want people's first impressions to be ruined by something being broken, but I'm not sure if I'm going to keep it around. The point of having the extension is to enjoy the experience that it provides, and I can release bug fixes pretty rapidly.
+
+## Homepage
+
+Sometimes ugly guys show up on my homepage because they're marked as being female. I'm not a big fan of ugly guys. I need a button to hide them!
+
+## Favorites / Visitors
+
+I was looking at my list of favorites and visitors and wondering how I could better organize all this information. What I ended up doing was making little tables atop each list that would summarize people: how many women and men; how many are straight, gay, or bi; how many in certain age ranges. Not only does it provide this summary, but by clicking on one of the items, you filter the list by it. This way, you can quickly see how many single bisexual women aged 25-29 are in your list.
+
+## Match Search
+
+With ads, the search fields, and everything else on the screen, I can only see the picture of the first result in a search result. What good is that? I present to you.. the match minibar. Now you can see the picture of each match. Click a picture to scroll down to their details.
+
+To go along with the minibar, I added a page list to the top of the search results. Don't see anyone you like? Click on to the next page without scrolling to the bottom.
+
+## Questions
+
+One thing that's always frustrated me about the questions is the sort order. When I see someone that I'm interested in, I like to compare our answers to the questions. And when I'm on there answering new questions and flipping through the pages, I start seeing repeats, going back, and seeing questions that weren't there before. I've enhanced the question to load every page at once and show all questions in a consistent order.
+
+Furthermore, the search function will now instantly search by looking for questions that contain the words you enter. Unfortunately, there's no good way to differentiate between an answer choice to a question and so search terms like "important" and "mandatory" will match on every question.
