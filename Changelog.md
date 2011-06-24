@@ -1,3 +1,14 @@
+# Version 0.6.1
+6/24/2011
+
+## Recently Viewed
+
++ Rewritten to use OkCupid's Recently Viewed list rather than tracking who you view. This means it won't lose who you viewed prior to installing the extension, it won't show yourself, and it won't take you to pages of the profile other than the main one. It all works exactly like OkCupid's list now except it shows 0 to 10 rows of people and the list is scrollable.
++ Added the Clear Recently Viewed button back in.
++ Note: BetterCupid will not retain your previous list of Recently Viewed so you'll be reset back to the last 6 people that OkCupid has listed.
+
+
+
 # Version 0.6.0
 6/18/2011
 
