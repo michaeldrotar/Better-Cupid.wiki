@@ -1,3 +1,12 @@
+# Version 0.7.2
+12/10/2011
+
+## Bug Fixes
+
++ There was a typo in the module loader that would cause it to never load the modules and thus never display the page if the DOM wasn't fully loaded at the same time that the document.body element was ready to go. This could theoretically happen on slower connections and on more load-intensive pages.
+
+
+
 # Version 0.7.1
 12/10/2011
 
