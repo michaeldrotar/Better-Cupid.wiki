@@ -1,3 +1,16 @@
+# Version 0.7.3
+12/10/2011
+
+## Bug Fixes
+
++ The Options Page wasn't properly resetting the slider control on the Recently Visited module's settings when the user reset settings.
+
+## People Summary
+
++ Modularized - I know some people really liked this one so I got it updated as quickly as I could. There's nothing new for it just yet.
+
+
+
 # Version 0.7.2
 12/10/2011
 
