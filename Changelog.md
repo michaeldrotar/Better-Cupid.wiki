@@ -1,3 +1,31 @@
+# Version 0.7.0
+12/6/2011
+
+## Special Note
+
+I want to apologize to all my users for BetterCupid having been so utterly broken these past few months. The good people at OkCupid decided to start making changes to their markup at a time when I was starting a new job and feeling generally lethargic about working outside of my job.
+
+I had set out to make some major changes to BetterCupid (yet again).. so when their changes hit, I just wasn't in a position where I could react quickly and keep things running. Many (mostly all) of BetterCupid's features are now in a state where they can no longer be used and must be fixed up, but I've been working hard this past week to get things running again.
+
+Please bear with me as I do my best to get things back together.
+
+## General
+
++ Implemented "modules" -- modules are independant pieces of HTML, CSS, and Javascript that combine to add some new feature-set to BetterCupid. For the user this won't seem like much of a difference.. there will still be the "Recently Viewed" stuff and the "Photobrowser" stuff and the "You Might Like" stuff, except that 'stuff' is now.. modules.. and modules will be much easier to develop and maintain then 'stuff' was. Maybe.. just maybe.. someone other than myself might want to write a module for BetterCupid someday.
++ BetterCupid can now handle upgrading versions without loss of data. By tracking the last installed version and the current version, upgrades can be detected, and scripts can be written to convert old data into new data.. ready and raring to go!
++ The Options page has a now Settings tab as its first, initial tab. This tab will house all of the settings for BetterCupid itself and for each module. I've been meaning to do this for so long.. it's pretty exciting to finally get it going.
+
+## Recently Visited
+
++ Modularized
++ New settings allow you to set how many rows should be visible without having to scroll and how many max rows should be shown. For instance, if you set visible rows to 5 and max rows to 25, you'll be able to see your first 5 rows right on the page. To see the other 20 rows, use your mouse wheel to scroll over them. If you set the visible rows to 0, the panel will be effectively hidden and not show up at all.
+
+## You Might Like
+
++ Modularized
+
+
+
 # Version 0.6.1
 6/24/2011
 
