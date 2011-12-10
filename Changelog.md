@@ -1,3 +1,20 @@
+# Version 0.7.1
+12/10/2011
+
+## General
+
++ If a module should fail (for instance, because the markup was changed and an object no longer exists), BetterCupid should now be able to recover and keep loading the other modules. What was happening was that the whole extension would come crashing down and so the website would never load (blue screen of death!) .. sorry, everyone.
+
+## Recently Visited
+
++ Fixed to work with OkCupid's new markup and styling
+
+## You Might Like
+
++ Fixed to work with OkCupid's new markup
+
+
+
 # Version 0.7.0
 12/6/2011
 
