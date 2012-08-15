@@ -1,6 +1,10 @@
 # Version 0.7.4
 8/15/2012
 
+## People Summary
+
++ Fixed to work with the new OkCupid markup changes.
+
 ## Manifest
 
 + Updated the manifest to v2 and made other necessary adjustments since Chrome won't be supporting v1 much longer. Overall, this new manifest seems buggy. During development, sometimes the extension was unable to retrieve its own ID.. which is necessary in accessing its files. So modules and things couldn't load properly. Reloading the extension a few times would eventually get it working again. I hope this doesn't happen in production.
